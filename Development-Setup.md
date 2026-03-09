@@ -13,16 +13,19 @@ Before you begin, ensure you have the following installed on your machine:
 
 
 🚀 Getting Started
+
 1. Clone the Repository
 Open your terminal and run the following:
 
 Bash
 git clone https://github.com/MaartenVanHove/ToDoMobileApplication
 cd first_project
+
 2. Install Dependencies
 Fetch the required packages from Pub.dev:
 
 Bash
 flutter pub get
+
 3. Database Initialization
 Since this app uses sqflite, the database schema is created automatically on the first run. However, if you are testing migrations, you may need to clear app data or increment the version in database_helper.dart.
