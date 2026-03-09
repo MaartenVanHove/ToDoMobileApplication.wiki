@@ -11,6 +11,6 @@
 - [ ] Drag-and-drop reordering for Tasks, List and Collections
 - [x] Search & Filter enhancements
 - [ ] Basic Analytics (Local)
-- [ ] Custom Color Scheme Selections 
+- [ ] Custom Color Scheme options
 
 ## 🟩 Phase 3: Power Features - `Future`
