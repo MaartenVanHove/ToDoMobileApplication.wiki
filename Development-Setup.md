@@ -17,7 +17,7 @@ Before you begin, ensure you have the following installed on your machine:
 Open your terminal and run the following:
 
 Bash
-git clone https://github.com/your-username/first_project.git
+git clone https://github.com/MaartenVanHove/ToDoMobileApplication
 cd first_project
 2. Install Dependencies
 Fetch the required packages from Pub.dev:
